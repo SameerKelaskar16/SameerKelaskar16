@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Sameer Kelaskar.
-- 👀 I’m interested in Embbedded software development.
-- 🌱 I’m currently learning Github/git itself, CPP.
-- 💞️ I’m looking to collaborate on ...
+- 👀 I’m interested in Embedded software development.
+- 🌱 I’m currently learning Github/git itself, Embedded C, embedded linux.
+- 💞️ I’m looking to collaborate on Automotive technologies...
 - 📫 How to reach me at twitter - @sameerkelaskar1
 
 <!---
